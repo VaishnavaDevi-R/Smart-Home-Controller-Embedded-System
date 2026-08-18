@@ -1,0 +1,67 @@
+# ==========================================
+# Smart Home Controller - Git Ignore
+# ==========================================
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# ---------- VS Code ----------
+.vscode/
+*.code-workspace
+
+# ---------- Python / Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- Build Files ----------
+build/
+dist/
+*.bin
+*.elf
+*.hex
+*.map
+
+# ---------- Arduino ----------
+*.hex
+*.eep
+*.bin
+
+# ---------- Temporary Files ----------
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+
+# ---------- OS Files ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Node / npm ----------
+node_modules/
+
+# ---------- Test / Coverage ----------
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ---------- Environment Variables ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Generated Cache ----------
+.cache/
