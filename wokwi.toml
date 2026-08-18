@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "build/smart_home_controller.ino.bin"
+elf = "build/smart_home_controller.ino.elf"

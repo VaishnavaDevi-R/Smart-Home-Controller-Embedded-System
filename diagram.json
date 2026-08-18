@@ -1,0 +1,334 @@
+{
+  "version": 1,
+  "author": "Vaishnava Devi R",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 20,
+      "left": 20,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pir-motion-sensor",
+      "id": "pir",
+      "top": -20,
+      "left": 350,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": 150,
+      "left": 350,
+      "attrs": {
+        "temperature": "29",
+        "humidity": "50"
+      }
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr",
+      "top": 300,
+      "left": 350,
+      "attrs": {
+        "lux": "100"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "lightLed",
+      "top": 30,
+      "left": 600,
+      "attrs": {
+        "color": "yellow",
+        "label": "ROOM LIGHT"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "fanLed",
+      "top": 120,
+      "left": 600,
+      "attrs": {
+        "color": "blue",
+        "label": "FAN"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "redLed",
+      "top": 210,
+      "left": 600,
+      "attrs": {
+        "color": "red",
+        "label": "ALERT"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "greenLed",
+      "top": 300,
+      "left": 600,
+      "attrs": {
+        "color": "green",
+        "label": "STATUS"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzzer",
+      "top": 390,
+      "left": 600,
+      "attrs": {
+        "volume": "0.5"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "lightButton",
+      "top": 450,
+      "left": 300,
+      "attrs": {
+        "color": "yellow",
+        "label": "MANUAL LIGHT"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "fanButton",
+      "top": 450,
+      "left": 450,
+      "attrs": {
+        "color": "blue",
+        "label": "MANUAL FAN"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "securityButton",
+      "top": 450,
+      "left": 600,
+      "attrs": {
+        "color": "red",
+        "label": "SECURITY"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rLight",
+      "top": 70,
+      "left": 520,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rFan",
+      "top": 160,
+      "left": 520,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rRed",
+      "top": 250,
+      "left": 520,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rGreen",
+      "top": 340,
+      "left": 520,
+      "attrs": {
+        "value": "220"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "pir:VCC",
+      "esp:5V",
+      "red",
+      []
+    ],
+    [
+      "pir:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "pir:OUT",
+      "esp:13",
+      "green",
+      []
+    ],
+    [
+      "dht:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "dht:GND",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "dht:SDA",
+      "esp:14",
+      "green",
+      []
+    ],
+    [
+      "ldr:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "ldr:GND",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "ldr:AO",
+      "esp:34",
+      "green",
+      []
+    ],
+    [
+      "esp:26",
+      "rLight:1",
+      "green",
+      []
+    ],
+    [
+      "rLight:2",
+      "lightLed:A",
+      "green",
+      []
+    ],
+    [
+      "lightLed:C",
+      "esp:GND.4",
+      "black",
+      []
+    ],
+    [
+      "esp:25",
+      "rFan:1",
+      "green",
+      []
+    ],
+    [
+      "rFan:2",
+      "fanLed:A",
+      "green",
+      []
+    ],
+    [
+      "fanLed:C",
+      "esp:GND.5",
+      "black",
+      []
+    ],
+    [
+      "esp:32",
+      "rRed:1",
+      "green",
+      []
+    ],
+    [
+      "rRed:2",
+      "redLed:A",
+      "green",
+      []
+    ],
+    [
+      "redLed:C",
+      "esp:GND.6",
+      "black",
+      []
+    ],
+    [
+      "esp:2",
+      "rGreen:1",
+      "green",
+      []
+    ],
+    [
+      "rGreen:2",
+      "greenLed:A",
+      "green",
+      []
+    ],
+    [
+      "greenLed:C",
+      "esp:GND.7",
+      "black",
+      []
+    ],
+    [
+      "buzzer:1",
+      "esp:GND.8",
+      "black",
+      []
+    ],
+    [
+      "buzzer:2",
+      "esp:27",
+      "green",
+      []
+    ],
+    [
+      "lightButton:1.l",
+      "esp:18",
+      "green",
+      []
+    ],
+    [
+      "lightButton:2.l",
+      "esp:GND.9",
+      "black",
+      []
+    ],
+    [
+      "fanButton:1.l",
+      "esp:19",
+      "green",
+      []
+    ],
+    [
+      "fanButton:2.l",
+      "esp:GND.10",
+      "black",
+      []
+    ],
+    [
+      "securityButton:1.l",
+      "esp:23",
+      "green",
+      []
+    ],
+    [
+      "securityButton:2.l",
+      "esp:GND.11",
+      "black",
+      []
+    ]
+  ],
+  "serialMonitor": {
+    "display": "always"
+  }
+}
